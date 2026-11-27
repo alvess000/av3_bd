@@ -357,3 +357,17 @@ SELECT * FROM solicitacao_reembolso;
 
 -- 10. Testar tabela historico_status_reembolso
 SELECT * FROM historico_status_reembolso;
+
+
+--2 
+
+
+
+ SELECT 
+  Ana Souza,  ana.admin@sleepstreet.com 
+  Carlos Silva, carlos.mod@sleepstreet.com
+  Beatriz Lima, beatriz.lima@email.com
+  Daniel Oliveira, daniel.oli@email.com
+  
+FROM  
+     
