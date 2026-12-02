@@ -368,9 +368,11 @@ SELECT * FROM historico_status_reembolso;
   Daniel Oliveira, daniel.oli@email.com
   
 FROM  
-     
-
-
+     Ana Souza 
+     Carlos Carlos Silva,
+     Beatriz Lima,
+     Daniel Oliveira
+WHERE tipo_perfil = 'VIAJAENTE' 
 
 
 
@@ -379,10 +381,10 @@ FROM
 
 
 SELECT 
-  nome,
+  nome, email 
  
 FROM 
-  tabela_1
+  
  
 INNER JOIN 
   tabela_2
