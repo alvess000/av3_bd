@@ -372,7 +372,8 @@ FROM
      Carlos Carlos Silva,
      Beatriz Lima,
      Daniel Oliveira
-WHERE tipo_perfil = 'VIAJAENTE' 
+WHERE tipo_perfil = 'VIAJAENTE' AND er_maior_idade = TRUE ORDER BY nome ASC LIMIT 4; 
+
 
 
 
