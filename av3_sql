@@ -359,17 +359,17 @@ SELECT * FROM solicitacao_reembolso;
 SELECT * FROM historico_status_reembolso;
 
 
---2 
 
-
-
+--  QUESTÃO 2
  SELECT 
   Ana Souza,  ana.admin@sleepstreet.com 
   Carlos Silva, carlos.mod@sleepstreet.com
   Beatriz Lima, beatriz.lima@email.com
   Daniel Oliveira, daniel.oli@email.com
   
-FROM;
+FROM  
+     
+
 
 
 
@@ -379,9 +379,8 @@ FROM;
 
 
 SELECT 
-   campo_1,
-   campo_2
-
+  nome,
+ 
 FROM 
   tabela_1
  
