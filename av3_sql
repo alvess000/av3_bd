@@ -369,7 +369,7 @@ FROM
     usuario u  
 WHERE tipo_perfil = 'VIAJANTE' AND eh_maior_idade = TRUE ORDER BY nome ASC LIMIT 4; 
 
-
+--QUESTÃO 5 
 
 SELECT
     es.nome AS estabelecimento,
@@ -395,7 +395,14 @@ ORDER BY
 
 
 
-
+--QUESTÃO 10
+SELECT 
+    v.viagem AS 
+    tv.titulo
+    un.nome
+    tipo 
+    o.orcamento
+FROM viagem v 
 
 
 
