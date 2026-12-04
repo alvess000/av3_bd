@@ -361,35 +361,19 @@ SELECT * FROM historico_status_reembolso;
 
 
 --  QUESTÃO 2
- SELECT 
-  Ana Souza,  ana.admin@sleepstreet.com 
-  Carlos Silva, carlos.mod@sleepstreet.com
-  Beatriz Lima, beatriz.lima@email.com
-  Daniel Oliveira, daniel.oli@email.com
-  
-FROM  
-     Ana Souza 
-     Carlos Carlos Silva,
-     Beatriz Lima,
-     Daniel Oliveira
-WHERE tipo_perfil = 'VIAJAENTE' AND er_maior_idade = TRUE ORDER BY nome ASC LIMIT 4; 
-
-
-
-
-
-
-
-
 SELECT 
-  nome, email 
- 
-FROM 
-  
- 
-INNER JOIN 
-  tabela_2
-ON tabela_1.id = tabela_2.fk 
+    u.nome,
+    u.email,
+    u.tipo_perfil
+FROM  
+    usuario u  
+WHERE tipo_perfil = 'VIAJANTE' AND eh_maior_idade = TRUE ORDER BY nome ASC LIMIT 4; 
+
+
+
+
+
+
 
 
 
