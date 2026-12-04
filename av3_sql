@@ -371,7 +371,23 @@ WHERE tipo_perfil = 'VIAJANTE' AND eh_maior_idade = TRUE ORDER BY nome ASC LIMIT
 
 
 
-
+SELECT
+    es.nome AS estabelecimento,
+    us.nome AS usuario,
+    va.titulo_viagem AS viagem,
+    av.nota AS avaliacao_estabelecimento
+FROM 
+    avaliacao_estabelecimento av
+INNER JOIN 
+    estabelecimento es ON av.fk_estabelecimento = es.id_estabelecimento
+INNER JOIN 
+    usuario us ON av.fk_usuario = us.id_usuario
+INNER JOIN 
+    viagem va ON av.fk_viagem = va.id_viagem
+WHERE 
+    av.nota = 4
+ORDER BY 
+    es.nome ASC;
 
 
 
